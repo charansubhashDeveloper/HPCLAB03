@@ -1,0 +1,6 @@
+q1_pthreads
+q1_serial
+q2_pthreads
+q2_serial
+__pycache__/
+*.pyc
